@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 510" role="img" aria-label="Factory system architecture">
+<defs>
+  <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#53748a"/></marker>
+  <style>text{font-family:Segoe UI,Arial,sans-serif;fill:#182d40;font-size:15px}.title{font-size:26px;font-weight:700}.sub{font-size:12px;fill:#456078}.node{fill:#e6f3ef;stroke:#4b8c7a;stroke-width:1.5}.other{fill:#edf3fa;stroke:#7692ab;stroke-width:1.5}.line{fill:none;stroke:#53748a;stroke-width:2;marker-end:url(#arrow)}</style>
+</defs>
+<rect width="1000" height="510" rx="16" fill="#f7fafc"/>
+<text x="28" y="40" class="title">Factory system architecture</text>
+<text x="28" y="62" class="sub">Simulation, cooperating agents and operator interfaces</text>
+<g class="line">
+ <path d="M184 157H218"/><path d="M389 157H423"/><path d="M604 157H638"/><path d="M804 157H838"/>
+ <path d="M511 253V195"/><path d="M908 195V273"/><path d="M838 292H779"/>
+ <path d="M710 273V230H890V195"/><path d="M908 339V401"/><path d="M838 325H808V382H710V401"/>
+</g>
+<g>
+ <rect class="other" x="24" y="119" width="160" height="76" rx="10"/><text x="38" y="148">Factory simulator</text><text x="38" y="171" class="sub">Sensor readings</text>
+ <rect class="node" x="218" y="119" width="171" height="76" rx="10"/><text x="232" y="148">Monitoring</text><text x="232" y="171" class="sub">Detect anomalies</text>
+ <rect class="node" x="423" y="119" width="181" height="76" rx="10"/><text x="437" y="148">Predictive intelligence</text><text x="437" y="171" class="sub">Match risk evidence</text>
+ <rect class="node" x="638" y="119" width="166" height="76" rx="10"/><text x="652" y="148">Decision-making</text><text x="652" y="171" class="sub">Apply business rules</text>
+ <rect class="node" x="838" y="119" width="140" height="76" rx="10"/><text x="850" y="148">Orchestration</text><text x="850" y="171" class="sub">Gate actions</text>
+ <rect class="other" x="423" y="253" width="181" height="65" rx="10"/><text x="437" y="279">Maintenance KB</text><text x="437" y="300" class="sub">Local guidance</text>
+ <rect class="other" x="638" y="273" width="141" height="66" rx="10"/><text x="650" y="299">Human approval</text><text x="650" y="320" class="sub">Critical stops</text>
+ <rect class="other" x="838" y="273" width="140" height="66" rx="10"/><text x="850" y="299">State + API</text><text x="850" y="320" class="sub">Local server</text>
+ <rect class="other" x="638" y="401" width="141" height="66" rx="10"/><text x="650" y="427">Dashboard</text><text x="650" y="448" class="sub">Operator view</text>
+ <rect class="other" x="838" y="401" width="140" height="66" rx="10"/><text x="850" y="427">OpenUSD</text><text x="850" y="448" class="sub">Scene export</text>
+</g>
+<text x="28" y="485" class="sub">Optional NIM reviews read the findings and actions through the server.</text>
+</svg>

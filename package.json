@@ -1,0 +1,8 @@
+{
+  "name": "factory-operations-console",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"start":"node src/server.js","test":"node --test","scene":"node src/export-scene.js"},
+  "engines":{"node":">=20"}
+}

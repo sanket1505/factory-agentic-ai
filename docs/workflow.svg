@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 570" role="img" aria-label="Overheating response workflow">
+<defs>
+ <marker id="a" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#53748a"/></marker>
+ <style>text{font-family:Segoe UI,Arial,sans-serif;fill:#182d40;font-size:16px}.title{font-size:26px;font-weight:700}.sub{font-size:13px;fill:#456078}.node{fill:#e6f3ef;stroke:#4b8c7a;stroke-width:1.5}.line{fill:none;stroke:#53748a;stroke-width:2;marker-end:url(#a)}</style>
+</defs>
+<rect width="880" height="570" rx="16" fill="#f7fafc"/>
+<text x="28" y="40" class="title">Overheating response workflow</text>
+<text x="28" y="62" class="sub">Example path for a critical sensor reading</text>
+<g class="line"><path d="M240 128H320"/><path d="M560 128H640"/><path d="M750 163V223"/><path d="M640 258H560"/><path d="M320 258H240"/><path d="M130 293V368"/><path d="M240 403H320"/><path d="M560 403H640"/></g>
+<g>
+ <rect class="node" x="20" y="93" width="220" height="70" rx="10"/><text x="34" y="120">1. Simulate sensor</text><text class="sub" x="34" y="143">M-03 reaches 119 °C</text>
+ <rect class="node" x="320" y="93" width="240" height="70" rx="10"/><text x="334" y="120">2. Monitor</text><text class="sub" x="334" y="143">Flag critical temperature</text>
+ <rect class="node" x="640" y="93" width="220" height="70" rx="10"/><text x="654" y="120">3. Predict</text><text class="sub" x="654" y="143">Match cooling risk to KB-01</text>
+ <rect class="node" x="640" y="223" width="220" height="70" rx="10"/><text x="654" y="250">4. Decide</text><text class="sub" x="654" y="273">Request controlled stop</text>
+ <rect class="node" x="320" y="223" width="240" height="70" rx="10"/><text x="334" y="250">5. Orchestrate</text><text class="sub" x="334" y="273">Hold action for approval</text>
+ <rect x="20" y="223" width="220" height="70" rx="10" fill="#fff1db" stroke="#b8883c"/><text x="34" y="250">6. Operator review</text><text class="sub" x="34" y="273">Approve or reject</text>
+ <rect class="node" x="20" y="368" width="220" height="70" rx="10"/><text x="34" y="395">7. Record outcome</text><text class="sub" x="34" y="418">Simulate stop or rejection</text>
+ <rect class="node" x="320" y="368" width="240" height="70" rx="10"/><text x="334" y="395">8. Update dashboard</text><text class="sub" x="334" y="418">Show action status</text>
+ <rect class="node" x="640" y="368" width="220" height="70" rx="10"/><text x="654" y="395">9. Export scene</text><text class="sub" x="654" y="418">Current state as USDA</text>
+</g>
+<text class="sub" x="28" y="490">Warning events produce inspection recommendations. Critical events require human approval.</text>
+<text class="sub" x="28" y="515">All actions affect the simulation only.</text>
+</svg>

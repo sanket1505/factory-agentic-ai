@@ -1,0 +1,351 @@
+{
+  "normal": {
+    "scenario": "normal",
+    "data": [
+      {
+        "id": "M-01",
+        "name": "CNC mill",
+        "temp": 64,
+        "vibration": 2.1,
+        "rpm": 1200
+      },
+      {
+        "id": "M-02",
+        "name": "Hydraulic press",
+        "temp": 71,
+        "vibration": 2.7,
+        "rpm": 900
+      },
+      {
+        "id": "M-03",
+        "name": "Assembly robot",
+        "temp": 59,
+        "vibration": 1.8,
+        "rpm": 1100
+      }
+    ],
+    "observations": [
+      {
+        "id": "M-01",
+        "signals": [],
+        "severity": "normal"
+      },
+      {
+        "id": "M-02",
+        "signals": [],
+        "severity": "normal"
+      },
+      {
+        "id": "M-03",
+        "signals": [],
+        "severity": "normal"
+      }
+    ],
+    "predictions": [],
+    "actions": [],
+    "trace": [
+      {
+        "agent": "Monitoring",
+        "detail": "All sensors within limits",
+        "count": 0
+      },
+      {
+        "agent": "Predictive intelligence",
+        "detail": "No failure indicators",
+        "count": 0
+      },
+      {
+        "agent": "Decision-making",
+        "detail": "No corrective action required",
+        "count": 0
+      },
+      {
+        "agent": "Orchestration",
+        "detail": "Monitoring continues",
+        "count": 0
+      }
+    ]
+  },
+  "heat": {
+    "scenario": "heat",
+    "data": [
+      {
+        "id": "M-01",
+        "name": "CNC mill",
+        "temp": 64,
+        "vibration": 2.1,
+        "rpm": 1200
+      },
+      {
+        "id": "M-02",
+        "name": "Hydraulic press",
+        "temp": 98,
+        "vibration": 2.7,
+        "rpm": 900
+      },
+      {
+        "id": "M-03",
+        "name": "Assembly robot",
+        "temp": 59,
+        "vibration": 1.8,
+        "rpm": 1100
+      }
+    ],
+    "observations": [
+      {
+        "id": "M-01",
+        "signals": [],
+        "severity": "normal"
+      },
+      {
+        "id": "M-02",
+        "signals": [
+          "temperature"
+        ],
+        "severity": "warning"
+      },
+      {
+        "id": "M-03",
+        "signals": [],
+        "severity": "normal"
+      }
+    ],
+    "predictions": [
+      {
+        "id": "M-02",
+        "severity": "warning",
+        "risks": [
+          {
+            "signal": "temperature",
+            "risk": "Cooling system stress",
+            "evidence": "98 °C",
+            "reference": "KB-01"
+          }
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "id": "M-02",
+        "severity": "warning",
+        "action": "inspect_cooling",
+        "requiresApproval": false,
+        "reason": "Cooling system stress",
+        "references": [
+          "KB-01"
+        ],
+        "status": "recommended"
+      }
+    ],
+    "trace": [
+      {
+        "agent": "Monitoring",
+        "detail": "Abnormal sensor readings detected",
+        "count": 1
+      },
+      {
+        "agent": "Predictive intelligence",
+        "detail": "Risk patterns matched to maintenance guidance",
+        "count": 1
+      },
+      {
+        "agent": "Decision-making",
+        "detail": "Corrective actions selected using business rules",
+        "count": 1
+      },
+      {
+        "agent": "Orchestration",
+        "detail": "Recommendations published",
+        "count": 1
+      }
+    ]
+  },
+  "critical": {
+    "scenario": "critical",
+    "data": [
+      {
+        "id": "M-01",
+        "name": "CNC mill",
+        "temp": 64,
+        "vibration": 2.1,
+        "rpm": 1200
+      },
+      {
+        "id": "M-02",
+        "name": "Hydraulic press",
+        "temp": 71,
+        "vibration": 2.7,
+        "rpm": 900
+      },
+      {
+        "id": "M-03",
+        "name": "Assembly robot",
+        "temp": 119,
+        "vibration": 1.8,
+        "rpm": 1100
+      }
+    ],
+    "observations": [
+      {
+        "id": "M-01",
+        "signals": [],
+        "severity": "normal"
+      },
+      {
+        "id": "M-02",
+        "signals": [],
+        "severity": "normal"
+      },
+      {
+        "id": "M-03",
+        "signals": [
+          "temperature"
+        ],
+        "severity": "critical"
+      }
+    ],
+    "predictions": [
+      {
+        "id": "M-03",
+        "severity": "critical",
+        "risks": [
+          {
+            "signal": "temperature",
+            "risk": "Cooling system stress",
+            "evidence": "119 °C",
+            "reference": "KB-01"
+          }
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "id": "M-03",
+        "severity": "critical",
+        "action": "controlled_stop",
+        "requiresApproval": true,
+        "reason": "Cooling system stress",
+        "references": [
+          "KB-01"
+        ],
+        "status": "awaiting_approval"
+      }
+    ],
+    "trace": [
+      {
+        "agent": "Monitoring",
+        "detail": "Abnormal sensor readings detected",
+        "count": 1
+      },
+      {
+        "agent": "Predictive intelligence",
+        "detail": "Risk patterns matched to maintenance guidance",
+        "count": 1
+      },
+      {
+        "agent": "Decision-making",
+        "detail": "Corrective actions selected using business rules",
+        "count": 1
+      },
+      {
+        "agent": "Orchestration",
+        "detail": "Critical action held for approval",
+        "count": 1
+      }
+    ]
+  },
+  "vibration": {
+    "scenario": "vibration",
+    "data": [
+      {
+        "id": "M-01",
+        "name": "CNC mill",
+        "temp": 64,
+        "vibration": 6.4,
+        "rpm": 1200
+      },
+      {
+        "id": "M-02",
+        "name": "Hydraulic press",
+        "temp": 71,
+        "vibration": 2.7,
+        "rpm": 900
+      },
+      {
+        "id": "M-03",
+        "name": "Assembly robot",
+        "temp": 59,
+        "vibration": 1.8,
+        "rpm": 1100
+      }
+    ],
+    "observations": [
+      {
+        "id": "M-01",
+        "signals": [
+          "vibration"
+        ],
+        "severity": "warning"
+      },
+      {
+        "id": "M-02",
+        "signals": [],
+        "severity": "normal"
+      },
+      {
+        "id": "M-03",
+        "signals": [],
+        "severity": "normal"
+      }
+    ],
+    "predictions": [
+      {
+        "id": "M-01",
+        "severity": "warning",
+        "risks": [
+          {
+            "signal": "vibration",
+            "risk": "Bearing or alignment wear",
+            "evidence": "6.4 mm/s RMS",
+            "reference": "KB-02"
+          }
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "id": "M-01",
+        "severity": "warning",
+        "action": "inspect_bearings",
+        "requiresApproval": false,
+        "reason": "Bearing or alignment wear",
+        "references": [
+          "KB-02"
+        ],
+        "status": "recommended"
+      }
+    ],
+    "trace": [
+      {
+        "agent": "Monitoring",
+        "detail": "Abnormal sensor readings detected",
+        "count": 1
+      },
+      {
+        "agent": "Predictive intelligence",
+        "detail": "Risk patterns matched to maintenance guidance",
+        "count": 1
+      },
+      {
+        "agent": "Decision-making",
+        "detail": "Corrective actions selected using business rules",
+        "count": 1
+      },
+      {
+        "agent": "Orchestration",
+        "detail": "Recommendations published",
+        "count": 1
+      }
+    ]
+  }
+}

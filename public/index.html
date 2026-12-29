@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Factory Operations Console</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="brand-icon">F</span><div><strong>FactoryOS</strong><small>OPERATIONS CONSOLE</small></div></div>
+  <div class="top-right"><span class="live"><i></i> SIMULATION ONLINE</span><span class="avatar">FO</span></div>
+</header>
+<main>
+  <section class="heading">
+    <div><div class="eyebrow">WORKSPACE / SMART FACTORY</div><h1>Factory operations</h1><p>Monitor equipment, inspect agent decisions and manage simulated responses.</p></div>
+    <div class="scenario"><label for="scenario">Simulation scenario</label><div class="controls"><select id="scenario"><option value="normal">Normal operation</option><option value="heat" selected>Overheating</option><option value="vibration">Excess vibration</option><option value="critical">Critical overheating</option></select><button id="run">Run scenario</button></div></div>
+  </section>
+  <div id="error" role="alert" hidden></div>
+  <section class="metrics" aria-label="Factory summary">
+    <article><span class="metric-label">Connected machines</span><strong id="connected">—</strong><small>Production floor</small></article>
+    <article><span class="metric-label">Healthy machines</span><strong id="healthy" class="green">—</strong><small>Within operating limits</small></article>
+    <article><span class="metric-label">Active anomalies</span><strong id="anomalies" class="amber">—</strong><small>Detected in latest run</small></article>
+    <article><span class="metric-label">Approval queue</span><strong id="pending">—</strong><small>Critical actions on hold</small></article>
+  </section>
+  <div class="workspace">
+    <section class="panel twin">
+      <div class="panel-head"><div><div class="eyebrow">DIGITAL TWIN</div><h2>Production floor</h2></div><a class="outline" href="/api/scene" download="factory.usda">Export USD ↓</a></div>
+      <div class="scene" id="scene" aria-label="Isometric factory visualization"></div>
+      <div class="legend"><span><i class="dot normal"></i>Normal</span><span><i class="dot warning"></i>Warning</span><span><i class="dot critical"></i>Critical</span><span class="scene-note">Isometric preview</span></div>
+      <div id="machines" class="machine-list"></div>
+    </section>
+    <section class="panel trace">
+      <div class="panel-head"><div><div class="eyebrow">AGENT ACTIVITY</div><h2>Orchestration trace</h2></div><span class="run-id" id="runid"></span></div>
+      <div id="trace"></div>
+    </section>
+  </div>
+  <section class="panel responses">
+    <div class="panel-head"><div><div class="eyebrow">RESPONSE CENTER</div><h2>Recommendations</h2></div><div class="controls"><button class="outline" id="retrieve" disabled>Retrieve guidance</button><button class="outline" id="nim" disabled>Run NIM analysis</button></div></div>
+    <div id="actions"></div><div id="summary" hidden></div>
+  </section>
+  <footer>FactoryOS · Simulated equipment and actions · Human approval required for critical stops</footer>
+</main>
+</body>
+</html>
